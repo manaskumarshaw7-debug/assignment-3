@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body {
+            background: #f9f9f9;
+            color: #333;
+        }
+
+        /* Header */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            padding: 1.2rem 3rem;
+            background: #111;
+            color: #fff;
+            align-items: center;
+        }
+
+        .header .nav a {
+            color: #fff;
+            margin-left: 1.5rem;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .header .nav a:hover {
+            color: #ff9800;
+        }
+
+        /* HERO */
+        .hero {
+            display: flex;
+            justify-content: space-between;
+            padding: 4rem 3rem;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .hero-text {
+            max-width: 40rem;
+        }
+
+        .highlight {
+            color: #ff9800;
+        }
+
+        /* Color Changing Animation */
+        .animated-role {
+            font-size: 1.7rem;
+            font-weight: 700;
+            animation: colorChange 4s infinite alternate;
+        }
+
+        @keyframes colorChange {
+            0% { color: #ff5722; }
+            50% { color: #2196f3; }
+            100% { color: #4caf50; }
+        }
+
+        .hero-img img {
+            width: 22rem;
+            border-radius: 50%;
+        }
+
+        /* Buttons */
+        .btn {
+            margin-top: 1.5rem;
+            padding: 0.8rem 2rem;
+            border: none;
+            background: #ff9800;
+            color: #fff;
+            cursor: pointer;
+            font-size: 1rem;
+            border-radius: 0.5rem;
+            transition: transform 0.3s;
+        }
+
+        .btn:hover {
+            transform: scale(1.08);
+        }
+
+        /* Section Title */
+        .section-title {
+            text-align: center;
+            font-size: 2.2rem;
+            margin-bottom: 2rem;
+        }
+
+        /* ABOUT */
+        .about {
+            padding: 3rem 3rem;
+            text-align: center;
+            line-height: 1.7;
+            font-size: 1.1rem;
+        }
+
+        /* SKILLS GRID */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+            gap: 1.5rem;
+            padding: 0 3rem;
+        }
+
+        .skill-card {
+            background: white;
+            padding: 2rem;
+            text-align: center;
+            border-radius: 1rem;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-8px);
+        }
+
+        /* PROJECT GRID */
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+            gap: 1.5rem;
+            padding: 0 3rem;
+        }
+
+        .project-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 1rem;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: scale(1.05);
+        }
+
+        /* CONTACT */
+        .contact-form {
+            max-width: 30rem;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            padding: 2rem;
+        }
+
+        .contact-form input, .contact-form textarea {
+            padding: 0.9rem;
+            border: 1px solid #ccc;
+            border-radius: 0.5rem;
+        }
+
+        /* FOOTER */
+        .footer {
+            text-align: center;
+            padding: 1rem;
+            background: #111;
+            color: white;
+            margin-top: 2rem;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .hero {
+                text-align: center;
+                flex-direction: column;
+            }
+
+            .hero-img img {
+                margin-top: 2rem;
+                width: 18rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="logo">MyPortfolio</div>
+        <nav class="nav">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-text">
+            <h1>Hello, I'm <span class="highlight">Manas</span></h1>
+            <h2 class="animated-role">Full Stack Developer</h2>
+            <p>I build responsive websites using HTML, CSS, JavaScript & modern frameworks.</p>
+
+            <button class="btn">Download Resume</button>
+        </div>
+
+        <div class="hero-img">
+            <img src="https://via.placeholder.com/350" alt="profile">
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+        <h2 class="section-title">About Me</h2>
+        <p>
+            I am a passionate web developer who loves building clean, modern, and responsive websites.
+            I enjoy learning new technologies and solving real-world problems through code.
+        </p>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="skills" id="skills">
+        <h2 class="section-title">Skills</h2>
+
+        <div class="skills-grid">
+            <div class="skill-card">HTML</div>
+            <div class="skill-card">CSS</div>
+            <div class="skill-card">JavaScript</div>
+            <div class="skill-card">React</div>
+            <div class="skill-card">Node.js</div>
+            <div class="skill-card">Git & GitHub</div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="projects" id="projects">
+        <h2 class="section-title">Projects</h2>
+
+        <div class="project-grid">
+            <div class="project-card">
+                <h3>Portfolio Website</h3>
+                <p>Responsive portfolio site using HTML, CSS, and animations.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Weather App</h3>
+                <p>Real-time weather data using API and JavaScript.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Todo App</h3>
+                <p>A simple responsive todo manager with local storage.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+        <h2 class="section-title">Contact Me</h2>
+
+        <form class="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="4" placeholder="Message"></textarea>
+            <button class="btn">Send Message</button>
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© 2025 Manas | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
